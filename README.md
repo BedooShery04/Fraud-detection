@@ -652,29 +652,7 @@ Configuration: 4GB RAM, Single Core
 
 ---
 
-## 🤝 Contributing
-
-### How to Contribute
-
-1. **Fork the repository**
-2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
-3. **Make your changes**
-4. **Test thoroughly**
-5. **Commit changes**: `git commit -m 'Add amazing feature'`
-6. **Push to branch**: `git push origin feature/amazing-feature`
-7. **Open a Pull Request**
-
-### Areas for Contribution
-
-- **New ML Models**: Add LSTM, SVM, or other algorithms
-- **Feature Engineering**: Additional fraud indicators
-- **UI Improvements**: Enhanced Streamlit dashboard
-- **Performance**: Optimize prediction speed
-- **Documentation**: Better guides and examples
-- **Testing**: Unit tests and integration tests
-- **Deployment**: Docker, Kubernetes support
-
-### Development Setup
+## Development Setup
 
 ```bash
 # Clone and setup
@@ -705,23 +683,6 @@ streamlit run app.py
 - [ ] Automated model retraining pipeline
 - [ ] Multi-language support
 
-### Roadmap
-
-**v1.1** (Q3 2024)
-- REST API endpoint
-- Docker containerization
-- Enhanced logging
-
-**v1.2** (Q4 2024)
-- Database integration
-- Real-time streaming
-- Advanced analytics
-
-**v2.0** (2025)
-- Multiple language support
-- Mobile application
-- Enterprise features
-
 ---
 
 ## 📞 Support & Contact
@@ -735,7 +696,6 @@ streamlit run app.py
 
 ### Resources
 
-- **Documentation**: See `README_COMPREHENSIVE.md` (when created)
 - **Jupyter Notebook**: `notebookea45800a36.ipynb` - Model training details
 - **Code Comments**: Extensively documented code throughout
 
@@ -754,30 +714,6 @@ This project is licensed under the **MIT License** - see LICENSE file for detail
 - **Streamlit** - Interactive web interface
 - **Scikit-learn** - ML utilities
 - **Plotly** - Data visualization
-
----
-
-## 📋 Changelog
-
-### Version 1.0.0 (Current)
-- Initial release
-- Three ML models (LR, RF, GBT)
-- Streamlit dashboard
-- Real-time predictions
-- Model comparison
-- Analytics dashboard
-
----
-
-## 🔐 Security Notes
-
-⚠️ **Important**:
-- This system should be used in a secure environment
-- Sensitive customer data should be properly encrypted
-- Models should be regularly validated against new fraud patterns
-- Implement proper access controls in production
-- Use HTTPS for any web deployment
-- Regularly update dependencies for security patches
 
 ---
 
