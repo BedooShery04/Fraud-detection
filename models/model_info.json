@@ -1,0 +1,47 @@
+{
+  "best_model_name": "Gradient Boosted Trees",
+  "best_by_auc": "Gradient Boosted Trees",
+  "all_models": [
+    "Random Forest",
+    "Gradient Boosted Trees",
+    "Logistic Regression"
+  ],
+  "metrics": {
+    "Random Forest": {
+      "F1-Score": 0.9980867277187015,
+      "Precision": 0.9966342108426494,
+      "Recall": 1.0,
+      "Accuracy": 0.9980161910868868,
+      "AUC-ROC": 0.9999708833210482
+    },
+    "Gradient Boosted Trees": {
+      "F1-Score": 0.9990577801075754,
+      "Precision": 0.9980231234649254,
+      "Recall": 1.0,
+      "Accuracy": 0.9990085822726499,
+      "AUC-ROC": 0.9999805330485951
+    },
+    "Logistic Regression": {
+      "F1-Score": 0.9089808566603983,
+      "Precision": 0.8491425646275915,
+      "Recall": 0.9984256100760955,
+      "Accuracy": 0.9090444557996934,
+      "AUC-ROC": 0.9721058974504075
+    }
+  },
+  "feature_columns": [
+    "amount",
+    "hour",
+    "day_of_week",
+    "customer_fraud_rate",
+    "merchant_fraud_rate",
+    "customer_transaction_count",
+    "customer_fraud_count",
+    "merchant_fraud_volatility"
+  ],
+  "class_weights": {
+    "0.0": 1.0,
+    "1.0": 1.0
+  },
+  "training_date": "2026-05-03 09:49:04.677989"
+}
